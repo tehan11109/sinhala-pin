@@ -31,4 +31,4 @@ powershell -STA -ExecutionPolicy Bypass -File .\SinhalaPin.ps1
 - `fm.ps1`: turns Sinhala Unicode into FM code.
 - `installer/`: run `installer/build.ps1` to build the setup file. Needs [NSIS](https://nsis.sourceforge.io).
 
-Made by Tehan. Built with PowerShell and Claude Code.
+Made by Tehan. Built with PowerShell.
